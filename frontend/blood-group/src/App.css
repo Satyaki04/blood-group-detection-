@@ -1,0 +1,68 @@
+.app-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 1rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  background: #f9f9fa;
+}
+
+.upload-box input[type="file"] {
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.preview-img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+button {
+  padding: 0.7rem 1.5rem;
+  background-color: #3273dc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.result-card {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  background: #fff;
+}
+
+.blood-group {
+  font-size: 4rem;
+  font-weight: 900;
+  margin-top: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  border-radius: 12px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Color-coded blood groups */
+.blood-group-Ap { background: #ff4d4d; color: white; }
+.blood-group-An { background: #cc0000; color: white; }
+.blood-group-Bp { background: #4d94ff; color: white; }
+.blood-group-Bn { background: #0047b3; color: white; }
+.blood-group-ABp { background: #9933ff; color: white; }
+.blood-group-ABn { background: #660099; color: white; }
+.blood-group-Op { background: #33cc33; color: white; }
+.blood-group-On { background: #267326; color: white; }
